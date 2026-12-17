@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+}
+
+body {
+  overflow: hidden;
+}
+
+
+html,body,#main-container {
+  overscroll-behavior: none;
+  overflow: hidden;
+}
+
+#main-container {
+  /* display: flex; */
+  background: #F5F4EE;
+  /* border: solid red; */
+  height: 92vh;
+}

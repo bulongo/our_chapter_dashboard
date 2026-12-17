@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Our Chapter</title>
+    <link href="{% static '_variables.css' %}?v={% now 'U' %}" rel="stylesheet">
+    <link href="{% static 'index.css' %}?v={% now 'U' %}" rel="stylesheet">
+    <link href="{% static 'navbar.css' %}?v={% now 'U' %}" rel="stylesheet">
+    <link href="{% static 'home.css' %}?v={% now 'U' %}" rel="stylesheet">
+    <script src="https://unpkg.com/htmx.org"></script>
+  </head>
+  <body>
+    <div id="main-container">
+      {% block content %}
+      {% endblock %}
+    </div>
+    {% include "partials/navbar.html" %}
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{% load static %}
+<nav class="nav-bar"
+  hx-boost="true"
+  hx-target="#main-container"
+  hx-select="#main-container">
+  <a href="/" class="nav-item">
+    <img src="{% static 'Assets/view-grid.svg' %}" alt="">
+    <p>overview</p>
+  </a>
+
+  <a href="/planning" class="nav-item">
+    <img src="{% static 'Assets/plan.svg' %}" alt="">
+    <p>planning</p>
+  </a>
+
+  <a href="/extras" class="nav-item">
+    <img src="{% static 'Assets/extra.svg' %}" alt="">
+    <p>extras</p>
+  </a>
+
+  <a href="/settings" class="nav-item">
+    <img src="{% static 'Assets/settings.svg' %}" alt="">
+    <p>settings</p>
+  </a>
+
+</nav>
