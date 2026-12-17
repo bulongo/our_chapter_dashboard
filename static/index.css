@@ -16,7 +16,9 @@ html,body,#main-container {
 
 #main-container {
   /* display: flex; */
-  background: #F5F4EE;
+  background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('./Assets/flower-bg.avif') center /cover no-repeat;
+  background-size: cover;
   /* border: solid red; */
   height: 92vh;
+  z-index: 5;
 }

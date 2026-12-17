@@ -18,7 +18,18 @@
   flex-direction: column;
   /* border: solid red; */
   padding: .4rem;
-
   text-decoration: none;
   color: var(--text);
+}
+
+.nav-item.active {
+  border: solid orange 1px;
+  height: 6vh;
+  transform: translateY(-3vh);
+  background: var(--nav-background);
+}
+
+img {
+  stroke: #fff;
+  /* background-color: #fff; */
 }
