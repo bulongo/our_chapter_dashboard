@@ -23,10 +23,11 @@
 }
 
 .nav-item.active {
-  border: solid orange 1px;
-  height: 6vh;
-  transform: translateY(-3vh);
-  background: var(--nav-background);
+  /* border: solid orange 1px; */
+  /* height: 6vh; */
+  color: var(--nav-background);
+  /* transform: scale(1.3); */
+  background: var(--text);
 }
 
 img {
