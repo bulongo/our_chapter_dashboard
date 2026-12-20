@@ -1,0 +1,22 @@
+.planning-list {
+  /* border: solid red; */
+  height: 92vh;
+  padding-top: 3rem;
+
+  a {
+    text-decoration: none;
+
+    li {
+      color: rgba(0, 0, 0, 0.8);
+      border: solid green 1px;
+      border-radius: 6px;
+      height: 10vh;
+      display: flex;
+      align-items: center;
+      text-transform: uppercase;
+      padding-left: .5rem;
+      margin: 1rem .5rem;
+    }
+
+  }
+}
