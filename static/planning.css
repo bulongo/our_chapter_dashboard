@@ -1,3 +1,11 @@
+.heading {
+  h2 {
+    text-align: center;
+    /* border: solid red; */
+    width: 100%;
+  }
+}
+
 .planning-list {
   /* border: solid red; */
   /* margin: .5rem 0; */

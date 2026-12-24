@@ -36,9 +36,9 @@
   box-shadow: 1px 3px 2px rgba(0,0,0,0.2);
   /* border-radius: 16px; */
   /* height: 6vh; */
-  color: var(--nav-background);
+  color: black;
   /* transform: scale(1.3); */
-  background: var(--text);
+  background: rgba(170,170,170,0.7);
   /* transition: 0.5s ease; */
 
 }
