@@ -1,15 +1,40 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block content %}
   <div>
     <h2>Planning</h2>
   </div>
-  <ul class="planning-list">
-    <a href="#"><li class="fire">Venue</li></a>
-    <a href="#"><li>Rings</li></a>
-    <a href="#"><li>Outfits</li></a>
-    <a href="#"><li>Camera</li></a>
-    <a href="#"><li>Cake</li></a>
-    <a href="#"><li>Cars</li></a>
-  </ul>
+  <div class="planning-list">
+    <a href="/planning/venue" class="card venue-card">
+      <img src="{% static 'Assets/venue-bg.jpg' %}" alt="image of venue" class="card-img">
+      <p>Venue</p>
+    </a>
+
+    <a href="/planning/rings" class="card list-card">
+      <img src="{% static 'Assets/rings-bg.jpg' %}" alt="image of rings" class="card-img">
+      <p>Rings</p>
+    </a>
+
+    <a href="/planning/outfits" class="card">
+     <img src="{% static 'Assets/dress-bg.jpg' %}" alt="image of dress" class="card-img">
+     <p>Outfits</p>
+    </a>
+
+    <a href="/planning/camera" class="card">
+      <img src="{% static 'Assets/camera-bg.jpg' %}" alt="image of camera" class="card-img">
+      <p>Camera</p>
+    </a>
+
+    <a href="/planning/cake" class="card">
+       <img src="{% static 'Assets/cake-bg.jpg' %}" alt="image of cake" class="card-img">
+       <p>Cake</p>
+    </a>
+
+    <a href="/planning/cars" class="card">
+      <img src="{% static 'Assets/cars-bg.jpg' %}" alt="image of car" class="card-img">
+      <p>Cars</p>
+    </a>
+
+  </div>
 {% endblock %}

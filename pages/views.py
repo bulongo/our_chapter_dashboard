@@ -4,7 +4,9 @@ from django.http import HttpResponse
 def index(request):
     return render(request,"home.html")
 
-def planning(request):
+def planning(request,page_name=""):
+    if(page_name):
+        return render(request,page_name + ".html")
     return render(request,"planning.html")
 
 def extras(request):
