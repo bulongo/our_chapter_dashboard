@@ -1,9 +1,10 @@
+import { updateActiveNav } from "./functions/updateActiveNav.js"
+
 const navItems = Array.from(document.querySelectorAll(".nav-item"))
 
-window.addEventListener("load", () => {
-  
-  console.log('you have reloaded the page')
-})
+document.addEventListener("DOMContentLoaded",updateActiveNav())
+document.addEventListener("htmx:afterSettle",updateActiveNav())
+window.addEventListener("popstate",updateActiveNav())
 
 navItems.forEach(navItem => {
   navItem.addEventListener('click',(e) => {
