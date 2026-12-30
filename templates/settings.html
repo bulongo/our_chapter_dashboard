@@ -1,12 +1,16 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block content %}
+<div class="settings">
   <div>
-    <h2>Settings</h2>
+    <h2> The Phiri's</h2>
   </div>
   <div>
-    <h4>Account</h4> 
-    <div>Manage Profile</div>
+    <div>
+      <img src="{% static 'Assets/thephiris.jpg' %}" alt="" class="profile-pic">
+      Manage Profile
+    </div>
     <div>Password and security</div>
     <div>Notifications</div>
   </div>
@@ -24,6 +28,6 @@
     <div>See FAQ</div>
     <div>Manual</div>
   </div>
-
+</div>
 
 {% endblock %}

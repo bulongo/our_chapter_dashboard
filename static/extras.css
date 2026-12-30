@@ -1,0 +1,9 @@
+.extras {
+  height: 92vh;
+
+  h2 {
+    text-align: center;
+    width: 100%;
+  }
+  background: blue;
+}
