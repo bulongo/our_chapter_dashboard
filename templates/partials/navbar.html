@@ -4,22 +4,22 @@
   hx-target="#main-container"
   hx-select="#main-container">
 
-  <a href="{% url 'home' %}" class="nav-item active">
+  <a href="{% url 'home' %}" class="nav-item overview-link">
     <img src="{% static 'Assets/view-grid.svg' %}" alt="">
     <p>overview</p>
   </a>
 
-  <a href="{% url 'planning' %}" class="nav-item">
+  <a href="{% url 'planning' %}" class="nav-item planning-link">
     <img src="{% static 'Assets/plan.svg' %}" alt="">
     <p>planning</p>
   </a>
 
-  <a href="{% url 'extras' %}" class="nav-item">
+  <a href="{% url 'extras' %}" class="nav-item extras-link">
     <img src="{% static 'Assets/extra.svg' %}" alt="">
     <p>extras</p>
   </a>
 
-  <a href="{% url 'settings' %}" class="nav-item">
+  <a href="{% url 'settings' %}" class="nav-item settings-link">
     <img src="{% static 'Assets/settings.svg' %}" alt="">
     <p>settings</p>
   </a>

@@ -1,17 +1,91 @@
 .settings {
-  height: 92vh;
+  height: 90dvh;
+  width: 205%;
+  overflow-x: scroll;
+  /* border: solid green; */
 
-  h2 {
-    width: 100%;
-    text-align: center;
+
+  .heading {
+    /* width:   /  */
+    /* margin-left: ; */
+    /* border: solid green; */
+     width: 50%;
+     text-align: center;
   }
-  img {
-    display: block;
-    margin: 0 auto;
-    object-fit: cover;
-    width: 200px;
-    height: 200px;
-    border-radius: 100%;
+
+  .settings-container {
+    /* border: solid red; */
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    /* flex-direction: row; */
+    width: 97%;
+    transition: 0.3s ease;
+
+    .settings-home {
+      border: solid white 1px;
+      width: 50%;
+
+      img {
+        display: block;
+        margin: 0 auto;
+        object-fit: cover;
+        width: 150px;
+        height: 150px;
+        border-radius: 100%;
+      }
+
+      div {
+          /* width: 98%; */
+          border: solid white 1px;
+          margin: .6rem;
+          padding: .4rem;
+      }
+
+      p {
+        border: solid white 1px;
+        padding: .5rem 0;
+        padding-left: .3rem;
+        margin: .6rem;
+      }
+
+
+      .profile-settings {
+        /* border: solid red; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+    }
+
+    .settings-details {
+      width: 50%;
+      border: solid white 1px;
+
+      .setting-heading {
+        border: solid white 1px;
+        width: 80%;
+        margin: 0 auto;
+        text-align: center;
+      } 
+
+      .setting-body {
+        border: solid red;
+        width: 90%;
+        margin: 0 auto;
+      }
+
+    }
+
+  }
+
+  .settings-container.expanded {
+    transform: translateX(-50%);
+    transition: 0.3s ease;
   }
 
 }
+
+

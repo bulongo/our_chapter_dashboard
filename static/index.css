@@ -4,20 +4,17 @@
   box-sizing: 0;
 }
 
-body {
-  overflow: hidden;
-}
-
-
 html,body,#main-container {
   overscroll-behavior: none;
-  overflow: hidden;
+  font-family: arial;
 }
 
 #main-container {
   /* display: flex; */
+  width: 100%;
   background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('./Assets/flower-bg.avif') center /cover no-repeat;
   background-size: cover;
+  overflow: hidden;
   /* border: solid red; */
   height: 92vh;
   z-index: 5;

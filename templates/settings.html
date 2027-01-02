@@ -3,31 +3,40 @@
 
 {% block content %}
 <div class="settings">
-  <div>
-    <h2> The Phiri's</h2>
-  </div>
-  <div>
-    <div>
-      <img src="{% static 'Assets/thephiris.jpg' %}" alt="" class="profile-pic">
-      Manage Profile
+    <h2 class="heading">Settings</h2>
+    <div class="settings-container">
+
+      <div class="settings-home">
+        <div class="profile-settings">
+          <img src="{% static 'Assets/thephiris.jpg' %}" alt="" class="profile-pic">
+          <br/>
+          <span>Manage Profile</span>
+        </div>
+
+        <div class="prefrences">
+          <h4>Prefrences</h4> 
+          <p class="settings-item">Theme </p>
+          <p class="settings-item">Language</p>
+          <p class="settings-item">Text size</p>
+        </div>
+
+        <div class="support">
+          <h4>Support</h4> 
+          <p class="settings-item">Contact Us</p>
+          <p class="settings-item">See FAQ</p>
+          <p class="settings-item">Manual</p>
+        </div>
+      </div>
+
+      <div class="settings-details">
+        <h4 class="setting-heading">Theme</h4>
+        <button type="button" class="back-btn"><- back</button>
+        <div class="setting-body">
+          <p>Here we have a setence of all the things that can happen</p>
+        </div>
+      </div>
+
     </div>
-    <div>Password and security</div>
-    <div>Notifications</div>
-  </div>
-
-  <div>
-    <h4>Prefrences</h4> 
-    <div>Theme </div>
-    <div>Language</div>
-    <div>Text size</div>
-  </div>
-
-  <div>
-    <h4>Support</h4> 
-    <div>Contact Us</div>
-    <div>See FAQ</div>
-    <div>Manual</div>
-  </div>
 </div>
 
 {% endblock %}
