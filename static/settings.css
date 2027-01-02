@@ -1,7 +1,9 @@
+@import "./partials/themes.css";
+
 .settings {
   height: 90dvh;
   width: 205%;
-  overflow-x: scroll;
+  /* overflow-x: scroll; */
   /* border: solid green; */
 
 
@@ -23,7 +25,7 @@
     transition: 0.3s ease;
 
     .settings-home {
-      border: solid white 1px;
+      /* border: solid white 1px; */
       width: 50%;
 
       img {
@@ -62,21 +64,34 @@
 
     .settings-details {
       width: 50%;
-      border: solid white 1px;
+      /* border: solid white 1px; */
 
       .setting-heading {
-        border: solid white 1px;
+        /* border: solid white 1px; */
+        padding: .3rem 0;
         width: 80%;
         margin: 0 auto;
         text-align: center;
       } 
 
+      .back-btn {
+        border: none;
+        width: 60px;
+        /* padding: .4rem; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 20px;
+        background:rgba(256,256,256,0.8);
+        margin-left: 1rem;
+      }
+
       .setting-body {
-        border: solid red;
+        /* border: solid red; */
+        /* height: 85%; */
         width: 90%;
         margin: 0 auto;
       }
-
     }
 
   }

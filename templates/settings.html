@@ -10,13 +10,13 @@
         <div class="profile-settings">
           <img src="{% static 'Assets/thephiris.jpg' %}" alt="" class="profile-pic">
           <br/>
-          <span>Manage Profile</span>
+          <p class="settings-item">Manage Profile</p>
         </div>
 
         <div class="prefrences">
           <h4>Prefrences</h4> 
-          <p class="settings-item">Theme </p>
-          <p class="settings-item">Language</p>
+          <p class="settings-item" data-url="{% url 'themes_partial' %}">Themes</p>
+          <p class="settings-item" data-url="{% url 'languages_partial' %}">Language</p>
           <p class="settings-item">Text size</p>
         </div>
 
@@ -29,9 +29,11 @@
       </div>
 
       <div class="settings-details">
-        <h4 class="setting-heading">Theme</h4>
+        <h4 class="setting-heading"></h4>
         <button type="button" class="back-btn"><- back</button>
         <div class="setting-body">
+          {% block settings_content %}
+          {% endblock %}
           <p>Here we have a setence of all the things that can happen</p>
         </div>
       </div>

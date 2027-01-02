@@ -17,8 +17,12 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path,include
+from . import api_views, views
 
 urlpatterns = [
     path("",include("pages.urls")),
     path("admin/", admin.site.urls),
+    path("settings/themes/",views.themes_partial,name="themes_partial"),
+    path("settings/languages/",views.languages_partial,name="languages_partial"),
+    path("api/Themes/",api_views.get_themes_data),
 ]
